@@ -201,7 +201,10 @@ describe("the probe of the site check", () => {
   describe("on the page", () => {
     beforeEach(() => {
       const html = readFileSync("index.html", "utf8");
-      document.body.innerHTML = /<body>([\s\S]*)<\/body>/.exec(html)?.[1]?.replace(/<script[\s\S]*?<\/script>/g, "") ?? "";
+      // Parse the page and remove its script elements as nodes. A regular expression misses <SCRIPT>, split tags and nested text.
+      const page = new DOMParser().parseFromString(html, "text/html");
+      for (const script of page.querySelectorAll("script")) script.remove();
+      document.body.innerHTML = page.body.innerHTML;
       vi.stubGlobal("ResizeObserver", StubObserver);
       vi.stubGlobal("matchMedia", (query: string) => ({ matches: query.includes("reduced-motion") }));
     });
