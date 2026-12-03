@@ -9,12 +9,12 @@ importers:
   .:
     dependencies:
       '@mark1russell7/text':
-        specifier: ^0.0.28
-        version: 0.0.28
+        specifier: ^0.0.29
+        version: 0.0.29
     devDependencies:
       '@mark1russell7/conventions':
-        specifier: ^0.60.0
-        version: 0.60.0
+        specifier: ^0.61.1
+        version: 0.61.1
       '@types/chrome':
         specifier: ^0.3.0
         version: 0.3.9
@@ -35,7 +35,7 @@ importers:
     dependencies:
       '@mark1russell7/site-pages':
         specifier: ^0.8.0
-        version: 0.8.11
+        version: 0.8.13
     devDependencies:
       '@mark1russell7/cue':
         specifier: ^2.1.4
@@ -261,8 +261,8 @@ packages:
     resolution: {integrity: sha512-gUZF7TJ4cQRvh4V3jQNSIzRNzMpGcI8u9MdfGbrR7rE7pkiOB+xbM45b3EWwK0YXu2FQpDEHUx/JjIQIMDOIXg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/conventions@0.60.0':
-    resolution: {integrity: sha512-737tvELBXguXTBb+yhLZ9YNfeH+rEbHgi3qawBbhWC5aeQ4HvN5bDBVzl+Fy28kjwmjH70zMF0OzQ2kh/yBSOA==}
+  '@mark1russell7/conventions@0.61.1':
+    resolution: {integrity: sha512-B8W9qFzJ3xHmTgpEwwI05AHahZirJFZ9ey78mED4Wvl3EuV49z9u6r/HiVXUdyD6pd+4HdCQZwtA0Ym3orkgwA==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -279,13 +279,13 @@ packages:
     resolution: {integrity: sha512-aLvXKUwYA8qcaQeuoTMMecN90ceIBLO1ua/3dm3Ae4PXGAeV35rQxvhHXmhJBYGLg7LNh4Xq/dPQjsfT+oxi+Q==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/site-pages@0.8.11':
-    resolution: {integrity: sha512-luVTPitir51SIA0h/nwtepofwaRH+ZCKUP0GGcHvh1pcTMiHZeB42iYA935iYUp0/hHqdf2Y3q1I/ndBpVzPoQ==}
+  '@mark1russell7/site-pages@0.8.13':
+    resolution: {integrity: sha512-QGIaOFO6IdNde2X8/2FH4YAIwQLXqwqDkxxYGCMUdAIChjlFYoSdAyJuyO3L2C/v+hrLYqxrKo/CP324PdtY/Q==}
     engines: {node: '>=22'}
     hasBin: true
 
-  '@mark1russell7/text@0.0.28':
-    resolution: {integrity: sha512-U8yHa7xHpvb//aLjTyowHF4hksms/VKGyDKsyj+2sQcmFZWEUfluUilbhVsj7TxruMb/yv8tp65TtU8ZFAWgbw==}
+  '@mark1russell7/text@0.0.29':
+    resolution: {integrity: sha512-LM1uVuIOSrGd2oOOJ2gOMHNX5DbLc7PRqyH5eT93Na26thdNyTb7nQ3RhB6N0WuhcdmFDvlMGF2rDWQ/3uLowg==}
     engines: {node: '>=22.12'}
 
   '@oxc-project/types@0.160.0':
@@ -937,10 +937,10 @@ snapshots:
 
   '@mark1russell7/code-shape@0.0.2': {}
 
-  '@mark1russell7/conventions@0.60.0':
+  '@mark1russell7/conventions@0.61.1':
     dependencies:
       '@mark1russell7/code-shape': 0.0.2
-      '@mark1russell7/text': 0.0.28
+      '@mark1russell7/text': 0.0.29
       yaml: 2.9.1
 
   '@mark1russell7/cue@2.1.5': {}
@@ -951,11 +951,11 @@ snapshots:
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.8
 
-  '@mark1russell7/site-pages@0.8.11':
+  '@mark1russell7/site-pages@0.8.13':
     dependencies:
       '@mark1russell7/rigor-statistics': 0.2.34
 
-  '@mark1russell7/text@0.0.28': {}
+  '@mark1russell7/text@0.0.29': {}
 
   '@oxc-project/types@0.160.0': {}
 
