@@ -18,10 +18,10 @@
   "license": "ISC",
   "packageManager": "pnpm@10.34.9",
   "dependencies": {
-    "@mark1russell7/text": "^0.0.29"
+    "@mark1russell7/text": "^0.0.30"
   },
   "devDependencies": {
-    "@mark1russell7/conventions": "^0.61.1",
+    "@mark1russell7/conventions": "^0.62.3",
     "@types/chrome": "^0.3.0",
     "@types/node": "^25.0.2",
     "@vitest/coverage-v8": "^5.0.3",
