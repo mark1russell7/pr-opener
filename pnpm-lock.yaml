@@ -9,12 +9,12 @@ importers:
   .:
     dependencies:
       '@mark1russell7/text':
-        specifier: ^0.0.30
-        version: 0.0.30
+        specifier: ^0.0.33
+        version: 0.0.33
     devDependencies:
       '@mark1russell7/conventions':
-        specifier: ^0.62.3
-        version: 0.62.3
+        specifier: ^0.65.0
+        version: 0.65.0
       '@types/chrome':
         specifier: ^0.3.0
         version: 0.3.9
@@ -34,8 +34,8 @@ importers:
   site:
     dependencies:
       '@mark1russell7/site-pages':
-        specifier: ^0.8.0
-        version: 0.8.14
+        specifier: ^0.9.2
+        version: 0.9.2
     devDependencies:
       '@mark1russell7/cue':
         specifier: ^2.1.4
@@ -309,8 +309,8 @@ packages:
     resolution: {integrity: sha512-gUZF7TJ4cQRvh4V3jQNSIzRNzMpGcI8u9MdfGbrR7rE7pkiOB+xbM45b3EWwK0YXu2FQpDEHUx/JjIQIMDOIXg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/conventions@0.62.3':
-    resolution: {integrity: sha512-DAC+cWqZ3PEOQnCLEEjSvWNV9bNJgg/2ZUreYPOpf5ar9kZxAIuQNVZRAHXHuqdmBUYpBDlqnfY1qBOXkgEVWg==}
+  '@mark1russell7/conventions@0.65.0':
+    resolution: {integrity: sha512-iVjbdMQCEWzUQfu33jakJseSYkNSwoPp+jOutVBvpP0XClGHEDKyK8LPG/VdOeJ7/YzTA9kpRHhF6rcBG885Jg==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -318,6 +318,14 @@ packages:
     resolution: {integrity: sha512-mmlHp9mw0YL7NCwF0bZclVclRkycDL7+hPTPyOqvKDjLz5U1ebSKlxb5VMKm5RMZyjGxwzEQdyJ+I15XaP63kQ==}
     engines: {node: '>=22'}
     hasBin: true
+
+  '@mark1russell7/files@0.0.12':
+    resolution: {integrity: sha512-u/aUPKB5CCJNiEskNRLnF004Yf6ykdcQX0SW9lPBPMsb2BcQNUTslKxLMoXrM2GFf65MvAdlNfV34+4IiRM3fg==}
+    engines: {node: '>=22'}
+
+  '@mark1russell7/optional@1.6.0':
+    resolution: {integrity: sha512-IODICW4PK5rOYNA0WOOhHEWsjauGbEk95zBcq8jJdidoCmzQbORTvOXF2P8YiRW0gaQf2LndeBm5k2lrWc9zKg==}
+    engines: {node: '>=22.12'}
 
   '@mark1russell7/rigor-generators@0.2.8':
     resolution: {integrity: sha512-mOAbp1MAeA691c+TykkkTOrESWj6JdoCAjzpx8Ffja4fvWaA9m0p+lo90W6kdRPiENyZmxy3iBle1VMPlbYBPg==}
@@ -327,13 +335,21 @@ packages:
     resolution: {integrity: sha512-aLvXKUwYA8qcaQeuoTMMecN90ceIBLO1ua/3dm3Ae4PXGAeV35rQxvhHXmhJBYGLg7LNh4Xq/dPQjsfT+oxi+Q==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/site-pages@0.8.14':
-    resolution: {integrity: sha512-anPTKTWBR/jkgwkZnXGSEPkMyy+fEzKnridy4ztaRR4M2TOdFmpC35VZc4xQSVbVuFSjztDCkpt9HE7ltoevNw==}
+  '@mark1russell7/site-pages@0.9.2':
+    resolution: {integrity: sha512-Ly0KakfgjqgRSPPYDaZtQjUxrnCzQchLK12EuoBGjmZF+Ry7ZKdBSL47RAh24+e/hTM6htYhc2QnF0wyPf7bvA==}
     engines: {node: '>=22'}
     hasBin: true
+    peerDependencies:
+      '@types/react': ^19.0.0
+      react: ^19.0.0
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      react:
+        optional: true
 
-  '@mark1russell7/text@0.0.30':
-    resolution: {integrity: sha512-QGryxFTutzBexpnOS/rZFs0fDpTH3XB+Vv+DbN6p87ftvnfNU4NZ/SPY0FXKUYRnoXtvq1mxgYiaCZ7faQaJgA==}
+  '@mark1russell7/text@0.0.33':
+    resolution: {integrity: sha512-784yCnN1oA7XnqfE1k0ZEiXG+MeYvLgS8nP05nZxMBdYqIgaKkOKC7DrSmYduWIZYKpbeg9aPUN126nQNvSnUg==}
     engines: {node: '>=22.12'}
 
   '@oxc-project/types@0.160.0':
@@ -1024,13 +1040,17 @@ snapshots:
 
   '@mark1russell7/code-shape@0.0.2': {}
 
-  '@mark1russell7/conventions@0.62.3':
+  '@mark1russell7/conventions@0.65.0':
     dependencies:
       '@mark1russell7/code-shape': 0.0.2
-      '@mark1russell7/text': 0.0.30
+      '@mark1russell7/text': 0.0.33
       yaml: 2.9.1
 
   '@mark1russell7/cue@2.1.5': {}
+
+  '@mark1russell7/files@0.0.12': {}
+
+  '@mark1russell7/optional@1.6.0': {}
 
   '@mark1russell7/rigor-generators@0.2.8': {}
 
@@ -1038,11 +1058,14 @@ snapshots:
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.8
 
-  '@mark1russell7/site-pages@0.8.14':
+  '@mark1russell7/site-pages@0.9.2':
     dependencies:
+      '@mark1russell7/files': 0.0.12
+      '@mark1russell7/optional': 1.6.0
       '@mark1russell7/rigor-statistics': 0.2.34
+      '@mark1russell7/text': 0.0.33
 
-  '@mark1russell7/text@0.0.30': {}
+  '@mark1russell7/text@0.0.33': {}
 
   '@oxc-project/types@0.160.0': {}
 
