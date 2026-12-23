@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@mark1russell7/text':
-        specifier: ^0.0.40
-        version: 0.0.40
+        specifier: ^0.0.45
+        version: 0.0.45
     devDependencies:
       '@mark1russell7/conventions':
         specifier: ^0.70.0
@@ -216,7 +216,7 @@ importers:
     devDependencies:
       '@mark1russell7/cue':
         specifier: ^2.1.4
-        version: 2.1.5
+        version: 2.1.7
       '@types/chrome':
         specifier: ^0.3.0
         version: 0.3.10
@@ -443,8 +443,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  '@mark1russell7/cue@2.1.5':
-    resolution: {integrity: sha512-mmlHp9mw0YL7NCwF0bZclVclRkycDL7+hPTPyOqvKDjLz5U1ebSKlxb5VMKm5RMZyjGxwzEQdyJ+I15XaP63kQ==}
+  '@mark1russell7/cue@2.1.7':
+    resolution: {integrity: sha512-DkiJOy9psB9Hw0q29zBk3tiyVG6ctBPl628+DCb6emBs0BUzBQ80Cg5rGQHNWV0D/wyswHCBQetF4ZAuiTJRLw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -479,6 +479,10 @@ packages:
 
   '@mark1russell7/text@0.0.40':
     resolution: {integrity: sha512-YwqEX0rKmUx0FZxwn3iXZ1N9VLdpnnix8VTYAaRowHGalpP39bYttUARkUDxWepuI3tN6kmUa2IUwLfz5lXO2g==}
+    engines: {node: '>=22.12'}
+
+  '@mark1russell7/text@0.0.45':
+    resolution: {integrity: sha512-eZy54Y0bd4k9AhQtsj5qqL34Sshvbs0xR8H6enJg8/lqcIiEGQiMhdYBUSfnyB/kJ2GqdOeCN8T4fDB4586NAw==}
     engines: {node: '>=22.12'}
 
   '@oxc-project/types@0.163.0':
@@ -1271,7 +1275,7 @@ snapshots:
       acorn: 8.19.2
       yaml: 2.9.1
 
-  '@mark1russell7/cue@2.1.5': {}
+  '@mark1russell7/cue@2.1.7': {}
 
   '@mark1russell7/files@0.0.13': {}
 
@@ -1291,6 +1295,8 @@ snapshots:
       '@mark1russell7/text': 0.0.40
 
   '@mark1russell7/text@0.0.40': {}
+
+  '@mark1russell7/text@0.0.45': {}
 
   '@oxc-project/types@0.163.0': {}
 
