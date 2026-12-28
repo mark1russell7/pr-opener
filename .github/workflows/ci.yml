@@ -18,14 +18,14 @@ concurrency:
 
 jobs:
   ci:
-    uses: mark1russell7/template/.github/workflows/reusable-ci.yml@a55d71a690c38429fdaee0ec15e8863f1df45970 # main
+    uses: mark1russell7/template/.github/workflows/reusable-ci.yml@d36f86a31d405049591addf92d7fdc0384cfbaaf # main
     permissions:
       contents: read
 
   # The site of .github/site.json: the build, the site check and the probe, with no deploy (CI.md of the
   # template, "The site config"). The Pages workflow deploys the same site from main.
   site:
-    uses: mark1russell7/template/.github/workflows/reusable-pages-check.yml@a55d71a690c38429fdaee0ec15e8863f1df45970 # main
+    uses: mark1russell7/template/.github/workflows/reusable-pages-check.yml@d36f86a31d405049591addf92d7fdc0384cfbaaf # main
     permissions:
       contents: read
 
@@ -39,6 +39,6 @@ jobs:
     timeout-minutes: 10
     permissions: {}
     steps:
-      - uses: mark1russell7/template/.github/actions/gate-summary@a55d71a690c38429fdaee0ec15e8863f1df45970 # main
+      - uses: mark1russell7/template/.github/actions/gate-summary@d36f86a31d405049591addf92d7fdc0384cfbaaf # main
         with:
           needs: ${{ toJSON(needs) }}
