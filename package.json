@@ -18,7 +18,7 @@
   "license": "ISC",
   "packageManager": "pnpm@12.31.0",
   "dependencies": {
-    "@mark1russell7/text": "^0.2.0"
+    "@mark1russell7/text": "^0.3.0"
   },
   "devDependencies": {
     "@mark1russell7/conventions": "^0.70.0",
